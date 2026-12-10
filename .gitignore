@@ -1,0 +1,8 @@
+.deps/
+.libs/
+*.la
+*.lo
+*.o
+__pycache__/
+test_omiotdb_rest
+test_omiotdb_rest.exe
