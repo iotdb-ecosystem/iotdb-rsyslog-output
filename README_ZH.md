@@ -56,7 +56,3 @@ make -C plugins/omiotdb check
 ```
 
 helper 测试使用模拟 HTTP transport，无需运行中的服务端。`tests/smoke_rsyslog.py` 是可选的表模型在线冒烟测试，需要使用独立测试服务，并设置 `IOTDB_URL`、`IOTDB_USER`、`IOTDB_PASSWORD`、`RSYSLOGD` 和 `RSYSLOG_MODULE_DIR` 环境变量。
-
-## 上游来源
-
-本项目是 [`mxmkeep/rsyslog-omtaos`](https://github.com/mxmkeep/rsyslog-omtaos) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的可观测集成。上游采用 Apache-2.0 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
