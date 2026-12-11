@@ -56,3 +56,7 @@ make -C plugins/omiotdb check
 ```
 
 The helper tests use a mocked HTTP transport and do not require a running server. `tests/smoke_rsyslog.py` is an optional live Table-model smoke test and requires a disposable server plus `IOTDB_URL`, `IOTDB_USER`, `IOTDB_PASSWORD`, `RSYSLOGD`, and `RSYSLOG_MODULE_DIR` environment variables.
+
+## Provenance
+
+This project is the Apache IoTDB counterpart of [`mxmkeep/rsyslog-omtaos`](https://github.com/mxmkeep/rsyslog-omtaos), a TDengine sink integration. Upstream is licensed under Apache-2.0; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).
